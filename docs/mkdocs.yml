@@ -9,6 +9,7 @@ nav:
   - Apps:
     - apps/task_app.md
     - apps/weather_app.md
+    - apps/etl_dashboard.md
   - Academic Projects:
     - academic/mypas.md
     - academic/parallel.md
