@@ -28,7 +28,6 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 0.75rem;
-  margin-bottom: 1.25rem;
 }
 
 .jhb-card {
@@ -102,50 +101,12 @@
   background: #ef4444;
 }
 
-.jhb-section-title {
-  margin: 0.85rem 0 0.5rem;
+.jhb-portal-note {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(128, 128, 128, 0.2);
   font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   opacity: 0.85;
-}
-
-.jhb-table-wrap {
-  overflow-x: auto;
-  margin-bottom: 1.25rem;
-}
-
-.jhb-table-wrap:last-child {
-  margin-bottom: 0;
-}
-
-.jhb-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.82rem;
-}
-
-.jhb-table th,
-.jhb-table td {
-  padding: 0.55rem 0.6rem;
-  text-align: left;
-  border-bottom: 1px solid rgba(128, 128, 128, 0.18);
-}
-
-.jhb-table th {
-  border-bottom-color: rgba(128, 128, 128, 0.3);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  opacity: 0.8;
-}
-
-.jhb-mono {
-  font-family: var(--md-code-font-family, monospace);
-  font-size: 0.78rem;
-}
-
-.jhb-muted {
-  opacity: 0.65;
 }
 
 .jhb-badge {
@@ -164,26 +125,4 @@
 .jhb-badge--down {
   background: rgba(239, 68, 68, 0.16);
   color: #ef4444;
-}
-
-.jhb-badge--warn {
-  background: rgba(245, 158, 11, 0.16);
-  color: #f59e0b;
-}
-
-.jhb-deploy-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  text-decoration: none !important;
-}
-
-.jhb-container-deploy {
-  margin-top: 0.25rem;
-}
-
-.jhb-commit {
-  font-size: 0.72rem;
-  padding: 0.08rem 0.35rem;
-  border-radius: 4px;
 }
