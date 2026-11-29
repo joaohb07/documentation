@@ -11,11 +11,11 @@
   <img alt="Polling" src="https://badgen.net/badge/Refresh/5s%20Live%20Fetch?color=teal" />
 </p>
 
-> **Real-time infrastructure observability embedded in static documentation.** Fetches live telemetry from `https://jhbserver.tail4bcb71.ts.net/api/status` directly in the browser, displaying CPU/RAM 5-minute trends, root storage usage, NVIDIA GPU metrics, CI/CD deployment status, endpoint latency, and per-container resource consumption.
+> **Real-time infrastructure observability embedded in static documentation.** Fetches live host telemetry from `https://jhbserver.tail4bcb71.ts.net/api/status` directly in the browser, displaying CPU/RAM 5-minute trends, root storage usage, uptime, thermal sensors, and NVIDIA GPU metrics.
 
 ---
 
-## Live Home-Lab Dashboard (`jhbserver`)
+## Live Host Telemetry (`jhbserver`)
 
 <div id="jhb-telemetry-root" class="jhb-telemetry-box">
   <div class="jhb-telemetry-header">
@@ -25,42 +25,8 @@
 
   <div id="jhb-host-grid" class="jhb-host-grid"></div>
 
-  <h4 class="jhb-section-title">Hosted Applications & Endpoint Latency</h4>
-  <div class="jhb-table-wrap">
-    <table class="jhb-table">
-      <thead>
-        <tr>
-          <th>Service</th>
-          <th>Route</th>
-          <th>Status</th>
-          <th>Last Deploy</th>
-          <th>HTTP</th>
-          <th>Latency</th>
-        </tr>
-      </thead>
-      <tbody id="jhb-probes-body">
-        <tr><td colspan="6" class="jhb-muted">Waiting for response...</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h4 class="jhb-section-title">Docker Containers</h4>
-  <div class="jhb-table-wrap">
-    <table class="jhb-table">
-      <thead>
-        <tr>
-          <th>Container</th>
-          <th>Image</th>
-          <th>State</th>
-          <th>CPU</th>
-          <th>Memory</th>
-          <th>Uptime / Status</th>
-        </tr>
-      </thead>
-      <tbody id="jhb-containers-body">
-        <tr><td colspan="6" class="jhb-muted">Waiting for response...</td></tr>
-      </tbody>
-    </table>
+  <div class="jhb-portal-note">
+    Looking for per-container CPU/RAM stats, CI/CD deployment badges, and internal endpoint latency probes? View the full real-time breakdown on the <a href="https://jhbserver.tail4bcb71.ts.net/" target="_blank" rel="noreferrer"><strong>Live Home-Lab Portal ↗</strong></a>.
   </div>
 </div>
 
@@ -135,10 +101,10 @@ Instead of running heavyweight agents (like Prometheus or Grafana) or granting r
   ],
   "probes": [
     {
-      "name": "Task App",
-      "url": "http://task-app:3000/",
-      "publicPath": "/task-app/",
-      "repoKey": "task-app",
+      "name": "Job Market ETL Dashboard",
+      "url": "http://job-market-dashboard:3000/",
+      "publicPath": "/etl-dashboard/",
+      "repoKey": "etl-job-market-pipeline",
       "up": true,
       "statusCode": 200,
       "latencyMs": 3
